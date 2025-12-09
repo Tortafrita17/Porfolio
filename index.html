@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Luciano Stabile</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- La navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand logo" href="#inicio">LMS</a>
+                <button class="theme-toggle me-3" id="themeToggle" aria-label="Cambiar Tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#sobre-mi">Sobre mí</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicios">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#proyectos">Proyectos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+    </header>
+
+    <main>
+        <!-- Seccion de inicio -->
+        <section id="inicio" class="hero d-flex align-items-center justify-content-center text-center">
+            <div class="container">
+                <h1 class="display-1 mb-3">Luciano Martin Stabile</h1>
+                <p class="lead fs-2">Desarrollador Web Frontend</p>
+            </div>
+        </section>
+
+        <!-- Data mia-->
+        <section id="sobre-mi" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Sober mi</h2>
+                <div class="row g-4" align-items-center>
+                    <div class="col-lg-6">
+                        <div class="about-text">
+                            <p>Soy un desarrollador web en proceso y tengo conocimientos en Frontend, Backend, etc, con estos ya implementados en diferentes proyectos</p>
+                            <p>Transformo las ideas de las personas en una pagina web</p>
+                            <p>Aparte de la programacion tambien me gusta leer o los videojuegos</p>
+                        </div>
+                    </div>
+                    <!-- Tecnologias q conozco -->
+                    <div class="col-lg-6">
+                        <h3 class="text-center mb-4" style="color: var(--primary-color);">Tecnologias que controlo</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-css3-alt"></i>
+                            <span>CSS</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-js"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-python"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-database"></i>
+                                <span>SQL</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-bootstrap"></i>
+                                <span>Bootstrap</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-react"></i>
+                                <span>React</span>
+                            </div>
+                        </div>
+                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicios -->
+         <section id="servicios" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-5">Lo que hago</h2>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card service-card h-100 text-center border-0 shadow-sm">
+                            <div class="card-body">
+                                <div class="service-icon mx-auto mb-3">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <h3 class="card-title h5">Desarrollo Frontend</h3>
+                                <p class="card-text">Creación de interfaces de usuario modernas, responsive y accesibles utilizando HTML, CSS, JavaScript y frameworks como React.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card service-card h-100 text-center border-0 shadow-sm">
+                            <div class="card-body">
+                                <div class="service-icon mx-auto mb-3">
+                                    <i class="fas fa-server"></i>
+                                </div>
+                                <h3 class="card-title h5">Desarrollo Backend</h3>
+                                <p class="card-text">Implementación de lógica de servidor, bases de datos y APIs utilizando Python y SQL para aplicaciones robustas.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card service-card h-100 text-center border-0 shadow-sm">
+                            <div class="card-body">
+                                <div class="service-icon mx-auto mb-3">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <h3 class="card-title h5">Diseños responsive</h3>
+                                <p class="card-text">Desarrollo de sitios web que se adaptan perfectamente a cualquier dispositivo, desde móviles hasta desktops.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </section>
+
+         <!-- La vida es un carruseeeeel-->
+
+         <section id="proyectos" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Mis proyectazos</h2>
+                <div id="projectsCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#projectsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#projectsCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#projectsCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#projectsCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                                              <div class="carousel-item active">
+                            <div class="card project-card mx-auto">
+                                <div class="project-image position-relative">
+                                    <img src="./capDeForos.jpg" class="d-block w-100" alt="Foro-estudio">
+                                    <div class="project-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                        <h3 class="text-white">Foro-estudio</h3>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h3 class="card-title">Foro-estudio</h3>
+                                    <p class="card-text">Una plataforma de foros diseñada para estudiantes y profesores, facilitando la comunicación y el intercambio de conocimientos.</p>
+                                    <div class="project-tags">
+                                        <span class="badge">HTML</span>
+                                        <span class="badge">CSS</span>
+                                        <span class="badge">JS</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="card project-card mx-auto">
+                                <div class="project-image position-relative">
+                                    <img src="./capDeEco.jpg" class="d-block w-100" alt="stoneGym">
+                                    <div class="project-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                        <h3 class="text-white">stoneGym</h3>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h3 class="card-title">stoneGym</h3>
+                                    <p class="card-text">Tienda e-commerce especializada en productos de gimnasio, con carrito de compras y sistema de gestión de inventario.</p>
+                                    <div class="project-tags">
+                                        <span class="badge">HTML</span>
+                                        <span class="badge">CSS</span>
+                                        <span class="badge">JS</span>
+                                        <span class="badge">Bootstrap</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="card project-card mx-auto">
+                                <div class="project-image position-relative">
+                                    <img src="./capDeInt.jpg" class="d-block w-100" alt="Intoxicados">
+                                    <div class="project-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                        <h3 class="text-white">Intoxicados</h3>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h3 class="card-title">Intoxicados</h3>
+                                    <p class="card-text">Sitio web dedicado a la banda Intoxicados, donde se pueden explorar sus álbumes, canciones e historia de la banda.</p>
+                                    <div class="project-tags">
+                                        <span class="badge">HTML</span>
+                                        <span class="badge">CSS</span>
+                                        <span class="badge">JS</span>
+                                        <span class="badge">Bootstrap</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="card project-card mx-auto">
+                                <div class="project-image position-relative">
+                                    <img src="./capDeGas.jpg" class="d-block w-100" alt="Control de gastos">
+                                    <div class="project-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                        <h3 class="text-white">Control de gastos</h3>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h3 class="card-title">Control de gastos</h3>
+                                    <p class="card-text">Aplicación web para registrar y controlar gastos personales para mejor gestión financiera.</p>
+                                    <div class="project-tags">
+                                        <span class="badge">HTML</span>
+                                        <span class="badge">CSS</span>
+                                        <span class="badge">JS</span>
+                                        <span class="badge">Bootstrap</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#projectsCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#projectsCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+            </div>
+         </section>
+         <!-- Contacto, como la cancion -->
+          <section id="contacto" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-5">Contacto</h2>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="text-center mb-4">
+                            <h3>Contame tu proyecto</h3>
+                            <p>Contactame para trabajar en tu proyecto</p>
+                        </div>
+
+                        <div class="contact-info text-center mb-4">
+                            <div class="d-inline-flex align-items-center gap-2 mb-3">
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:Lucianomartinstabile@gmail.com">Lucianomartinstabile@gmail.com</a>
+                            </div>
+                            <div class="d-inline-flex align-items-center gap-2 ms-4">
+                                <i class="fas fa-phone"></i>
+                                <span>11-2222-3333</span>
+                            </div>
+                        </div>
+
+                        <!-- Mini formulario pa la gente -->
+                        <form class="contact-form" id="contactForm" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="nombre" class="form-label">Nombre</label>
+                                    <input type="text" class="form-control" id="nombre" name="nombre" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="apellido" class="form-label">Apellido</label>
+                                    <input type="text" class="form-control" id="apellido" name="apellido" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="telefono" class="form-label">Teléfono</label>
+                                    <input type="tel" class="form-control" id="telefono" name="telefono" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="mensaje" class="form-label">Mensaje</label>
+                                    <textarea class="form-control" id="mensaje" name="mensaje" rows="5"></textarea>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg submit-btn">
+                                        <span>Enviar</span>
+                                        <i class="fas fa-paper-plane ms-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4 text-center text-white">
+        <div class="container">
+            <p>Luciano Martin Stabile. Derechos reservadooooos</p>
+        </div>
+    </footer>
+    
+    <button class="btn btn-primary back-to-top" id="backToTop" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
